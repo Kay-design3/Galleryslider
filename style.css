@@ -1,0 +1,44 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-image: linear-gradient(to bottom right, rgb(255, 255, 4), rgb(217, 255, 46), rgb(9, 255, 9));
+    width: 1330px;
+    height: 100vh;
+}
+
+.container{
+    height: 100vh;
+    position: relative;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+}
+
+h1{
+    color: green;
+    display: flex;
+    justify-content: center;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 25%;
+    overflow-x: auto;
+    width: 100%;
+}
+
+li{
+    list-style: none;
+}
+
+img{
+    width: 280px;
+    height: auto;
+    margin-left: 20px;
+}
+
+ul::-webkit-scrollbar {
+  display: none; 
+}
